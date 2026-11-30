@@ -267,18 +267,32 @@ ul {
 }
 
 
-/* links page: two columns when there's room */
+/* links page: 2x2 boxes when there's room */
 .link-cols {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 17rem));
+  grid-template-rows: auto auto;
+  grid-auto-flow: column;
   justify-content: center;
-  align-items: flex-start;
-  gap: 4rem;
+  gap: 1.2rem;
+  margin: 2vh auto;
+}
+
+.link-box {
+  border: 1px solid var(--lc);
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.15);
+  padding: 1.2vh 1rem 1.6vh;
+}
+
+.link-box h3 {
+  margin: 0.4vh 0 1vh;
 }
 
 @media (max-width: 600px) {
   .link-cols {
-    flex-direction: column;
-    align-items: center;
-    gap: 0;
+    grid-template-columns: minmax(0, 20rem);
+    grid-template-rows: none;
+    grid-auto-flow: row;
   }
 }
