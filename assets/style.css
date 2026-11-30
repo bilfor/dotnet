@@ -230,11 +230,11 @@ ul {
 }
 
 .navi-heading {
-  font-style: italic;
-  font-weight: 600;
+  font-family: 'IBM Plex Mono', monospace;
   font-size: 0.7rem;
-  color: var(--tc);
-  letter-spacing: 0.03em;
+  color: var(--lc);
+  opacity: 0.8;
+  letter-spacing: 0.05em;
 }
 
 .navi-subheading {
