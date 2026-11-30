@@ -266,3 +266,19 @@ ul {
   opacity: 0.8;
 }
 
+
+/* links page: two columns when there's room */
+.link-cols {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+@media (max-width: 600px) {
+  .link-cols {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+}
